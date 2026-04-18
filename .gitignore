@@ -1,0 +1,26 @@
+# Python bytecode
+__pycache__/
+*.pyc
+*.pyo
+
+# Logs
+log/
+
+# Windows artifacts
+nul
+_nul
+
+# Temporary files
+*.tmp
+temp_sel.txt
+_segbc.txt
+_segment.txt
+_snip.txt
+
+# Output files
+output/
+
+# Large vendored directories (keep on disk, not in git)
+PaddleOCR-main/
+ocr_dataset/
+ocr_models/
